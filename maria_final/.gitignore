@@ -1,0 +1,3 @@
+out/*/predictions.csv
+out/*/per_user.json
+__pycache__/
