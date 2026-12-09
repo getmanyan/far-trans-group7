@@ -1,0 +1,3 @@
+# Large generated per-user artifacts: keep locally, reproduce via README.
+out/**/predictions.csv
+out/**/per_user.json

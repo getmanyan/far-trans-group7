@@ -1,0 +1,235 @@
+{
+ "reference_commit": "de34465",
+ "command": "python3 maria_final/compare_dev.py --course-dir /Users/dafaritova/Downloads/RecSys-LLMs-HW2-faritova/project --data-dir /Users/dafaritova/Downloads/FAR-Trans --generations maria_hw3/inputs/hw2_generations.jsonl --output-dir dilara_final/out/dev_0601_repro",
+ "dataset": {
+  "cutoff": "2021-06-01",
+  "end_exclusive": "2021-07-01",
+  "horizon_days": 30
+ },
+ "user_set": {
+  "users": 10404,
+  "reference_users_sha256": "d469fd3eca2fa37c2afbb01e3179fec01aaab5605815ea797aeaae55ef5038ab",
+  "repro_users_sha256": "d469fd3eca2fa37c2afbb01e3179fec01aaab5605815ea797aeaae55ef5038ab",
+  "equal": true
+ },
+ "config": {
+  "cutoff": {
+   "reference": "2021-06-01",
+   "repro": "2021-06-01",
+   "equal": true
+  },
+  "end_exclusive": {
+   "reference": "2021-07-01",
+   "repro": "2021-07-01",
+   "equal": true
+  },
+  "horizon_days": {
+   "reference": 30,
+   "repro": 30,
+   "equal": true
+  },
+  "users": {
+   "reference": 10404,
+   "repro": 10404,
+   "equal": true
+  },
+  "eligible_assets": {
+   "reference": 767,
+   "repro": 767,
+   "equal": true
+  },
+  "training_customers": {
+   "reference": 10457,
+   "repro": 10457,
+   "equal": true
+  },
+  "training_pairs": {
+   "reference": 38041,
+   "repro": 38041,
+   "equal": true
+  },
+  "params": {
+   "reference": {
+    "k_users": 50,
+    "ppr_restart": 0.5,
+    "als": {
+     "factors": 32,
+     "reg": 0.1,
+     "alpha": 10.0,
+     "iters": 12,
+     "seed": 42
+    }
+   },
+   "repro": {
+    "k_users": 50,
+    "ppr_restart": 0.5,
+    "als": {
+     "factors": 32,
+     "reg": 0.1,
+     "alpha": 10.0,
+     "iters": 12,
+     "seed": 42
+    }
+   },
+   "equal": true
+  },
+  "llm_invalid_outputs": {
+   "reference": 0,
+   "repro": 0,
+   "equal": true
+  }
+ },
+ "metric": {
+  "definition": "binary nDCG@10, unrounded mean over all users, empty truth = 0",
+  "tie_break": "ascending ISIN after rounding scores to 12 decimals",
+  "aggregation_note": "per-user nDCG values are identical; the published mean is reproduced exactly by math.fsum, naive sum differs by <=1 ulp"
+ },
+ "expected_lb_item_knn": 0.053646245634848336,
+ "methods": {
+  "popularity": {
+   "reference_ndcg_all": 0.026172888075933286,
+   "repro_ndcg_all": 0.02617288807593327,
+   "repro_fsum_ndcg_all": 0.026172888075933286,
+   "repro_exact_ndcg_all": 0.026172888075933286,
+   "fsum_matches_reference": true,
+   "naive_abs_diff_vs_reference": 1.734723475976807e-17
+  },
+  "latest_buy": {
+   "reference_ndcg_all": 0.05263282198045577,
+   "repro_ndcg_all": 0.05263282198045581,
+   "repro_fsum_ndcg_all": 0.05263282198045577,
+   "repro_exact_ndcg_all": 0.05263282198045577,
+   "fsum_matches_reference": true,
+   "naive_abs_diff_vs_reference": 4.163336342344337e-17
+  },
+  "original_text_cbf": {
+   "reference_ndcg_all": 0.04193109517669508,
+   "repro_ndcg_all": 0.0419310951766951,
+   "repro_fsum_ndcg_all": 0.04193109517669508,
+   "repro_exact_ndcg_all": 0.04193109517669508,
+   "fsum_matches_reference": true,
+   "naive_abs_diff_vs_reference": 2.0816681711721685e-17
+  },
+  "llmrec_encoder": {
+   "reference_ndcg_all": 0.04254779868913411,
+   "repro_ndcg_all": 0.04254779868913415,
+   "repro_fsum_ndcg_all": 0.04254779868913411,
+   "repro_exact_ndcg_all": 0.04254779868913411,
+   "fsum_matches_reference": true,
+   "naive_abs_diff_vs_reference": 4.163336342344337e-17
+  },
+  "item_knn": {
+   "reference_ndcg_all": 0.021393956735349825,
+   "repro_ndcg_all": 0.021393956735349783,
+   "repro_fsum_ndcg_all": 0.021393956735349825,
+   "repro_exact_ndcg_all": 0.021393956735349825,
+   "fsum_matches_reference": true,
+   "naive_abs_diff_vs_reference": 4.163336342344337e-17
+  },
+  "user_knn": {
+   "reference_ndcg_all": 0.04141888079616969,
+   "repro_ndcg_all": 0.04144618820675895,
+   "repro_fsum_ndcg_all": 0.04144618820675891,
+   "repro_exact_ndcg_all": 0.04144618820675891,
+   "fsum_matches_reference": false,
+   "naive_abs_diff_vs_reference": 2.7307410589261227e-05
+  },
+  "assoc_rules": {
+   "reference_ndcg_all": 0.024991204533994598,
+   "repro_ndcg_all": 0.02499120453399458,
+   "repro_fsum_ndcg_all": 0.024991204533994598,
+   "repro_exact_ndcg_all": 0.024991204533994595,
+   "fsum_matches_reference": true,
+   "naive_abs_diff_vs_reference": 1.734723475976807e-17
+  },
+  "ppr": {
+   "reference_ndcg_all": 0.04322991820793309,
+   "repro_ndcg_all": 0.04322991820793309,
+   "repro_fsum_ndcg_all": 0.04322991820793309,
+   "repro_exact_ndcg_all": 0.043229918207933093,
+   "fsum_matches_reference": true,
+   "naive_abs_diff_vs_reference": 0.0
+  },
+  "mf_als": {
+   "reference_ndcg_all": 0.04115447869790677,
+   "repro_ndcg_all": 0.0411544786979068,
+   "repro_fsum_ndcg_all": 0.04115447869790677,
+   "repro_exact_ndcg_all": 0.04115447869790677,
+   "fsum_matches_reference": true,
+   "naive_abs_diff_vs_reference": 3.469446951953614e-17
+  },
+  "lb+item_knn": {
+   "reference_ndcg_all": 0.053646245634848336,
+   "repro_ndcg_all": 0.05364624563484838,
+   "repro_fsum_ndcg_all": 0.053646245634848336,
+   "repro_exact_ndcg_all": 0.05364624563484834,
+   "fsum_matches_reference": true,
+   "naive_abs_diff_vs_reference": 4.163336342344337e-17
+  },
+  "lb+user_knn": {
+   "reference_ndcg_all": 0.052164286899851024,
+   "repro_ndcg_all": 0.05195550589588842,
+   "repro_fsum_ndcg_all": 0.051955505895888376,
+   "repro_exact_ndcg_all": 0.051955505895888376,
+   "fsum_matches_reference": false,
+   "naive_abs_diff_vs_reference": 0.00020878100396260618
+  },
+  "lb+assoc_rules": {
+   "reference_ndcg_all": 0.05354473637479766,
+   "repro_ndcg_all": 0.05354473637479768,
+   "repro_fsum_ndcg_all": 0.05354473637479766,
+   "repro_exact_ndcg_all": 0.05354473637479766,
+   "fsum_matches_reference": true,
+   "naive_abs_diff_vs_reference": 2.0816681711721685e-17
+  },
+  "lb+ppr": {
+   "reference_ndcg_all": 0.05365442784639161,
+   "repro_ndcg_all": 0.05365442784639163,
+   "repro_fsum_ndcg_all": 0.05365442784639161,
+   "repro_exact_ndcg_all": 0.05365442784639161,
+   "fsum_matches_reference": true,
+   "naive_abs_diff_vs_reference": 2.0816681711721685e-17
+  },
+  "lb+mf_als": {
+   "reference_ndcg_all": 0.051571154889550455,
+   "repro_ndcg_all": 0.05157115488955051,
+   "repro_fsum_ndcg_all": 0.051571154889550455,
+   "repro_exact_ndcg_all": 0.051571154889550455,
+   "fsum_matches_reference": true,
+   "naive_abs_diff_vs_reference": 5.551115123125783e-17
+  },
+  "lb+original_text_cbf": {
+   "reference_ndcg_all": 0.0519383408259465,
+   "repro_ndcg_all": 0.05193834082594656,
+   "repro_fsum_ndcg_all": 0.0519383408259465,
+   "repro_exact_ndcg_all": 0.05193834082594649,
+   "fsum_matches_reference": true,
+   "naive_abs_diff_vs_reference": 6.245004513516506e-17
+  },
+  "lb+llmrec_encoder": {
+   "reference_ndcg_all": 0.051988033242869686,
+   "repro_ndcg_all": 0.05198803324286974,
+   "repro_fsum_ndcg_all": 0.051988033242869686,
+   "repro_exact_ndcg_all": 0.05198803324286968,
+   "fsum_matches_reference": true,
+   "naive_abs_diff_vs_reference": 5.551115123125783e-17
+  }
+ },
+ "predictions_csv_sha256": "f6fb4cf855b9a2aa92cb2b644f7a03a18ff398a930470ee0cd1dc6a8d16c4e86",
+ "reference_manifest_script_sha256": "569cd6233db376b464059855f870f4c27261168c1006b7fccba481ca9374d55c",
+ "committed_script_sha256": "0a42e2f5ee88b13a995b01b799944cc362a6fb770b618008ad9e11003ded36e2",
+ "repro_manifest_script_sha256": "0a42e2f5ee88b13a995b01b799944cc362a6fb770b618008ad9e11003ded36e2",
+ "stale_reference_script_hash": "committed reference manifest script_sha256 does not match the committed compare_dev.py (reference summary was produced by an earlier revision); per-user scores still reproduce with the committed script",
+ "checks": {
+  "user_set_equal": true,
+  "config_equal": true,
+  "lb_item_knn_exact_expected": true,
+  "stable_methods_fsum_match_reference": true,
+  "argpartition_unstable_methods": [
+   "lb+user_knn",
+   "user_knn"
+  ],
+  "argpartition_methods_note": "np.argpartition neighbour selection is unstable across numpy/BLAS builds; these two methods are reported but not used as reproduction targets",
+  "naive_sum_max_abs_diff_excluding_unstable": 6.245004513516506e-17
+ }
+}
