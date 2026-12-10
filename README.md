@@ -11,6 +11,14 @@ Joint question (Session 1): do LLM-derived asset representations improve nDCG@10
 recommender on raw FAR-Trans metadata, in particular for customers with 1–3 past purchases?
 After Session 2 we narrowed it to *under which conditions* such representations help.
 
+## Final project (AVITO) — submission
+
+Final method **Latest buy + item-kNN**, nDCG@10 **0.06926** on the official 1,000 AVITO users
+(supplied LLM Encoder 0.06526, Latest buy 0.06558). Commit, run command, configuration, dependencies,
+timing, all baselines and file locations: [`FINAL_SUBMISSION.md`](FINAL_SUBMISSION.md).
+Code: [`maria_final/`](maria_final/) (method, official run, diagnostics) and branch
+[`dilara/final-llm-ablation`](https://github.com/getmanyan/far-trans-group7/tree/dilara/final-llm-ablation) (LLM ablation).
+
 ## Where each member's work is
 
 | Member | Session 2 (HW2) change | Location |
