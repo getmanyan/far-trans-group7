@@ -1,0 +1,15 @@
+ours mean 0.06925810783509224  latest_buy mean 0.06558024052531937
+ours vs LB up/down 18 0
+mean diff 0.003677867309772882
+bootstrap CI (seed42) 0.0018937036277072868 0.005682633772811801
+users whose list does not start with Latest-buy prefix 0
+buyers 149 repeat buyers 105 new buyers 79 both 35
+repeat assets 205 new assets 117
+repeat hits ours/LB 175 175  new hits ours/LB 22 5
+new-only buyers missed by hybrid 31
+new purchases to assets with >=5 earlier buyers 116 of 117
+clients with >=10 held assets 92
+new-buyers among them 32
+clients with a new purchase 79 of which >=10 held 32
+new-only missed with no free slot 7
+example client held 12 new bought 1 [413] cat ['Stock']
