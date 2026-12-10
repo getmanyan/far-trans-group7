@@ -1,0 +1,15 @@
+{
+  "method": "candidate_order_first10",
+  "protocol_sha256": "ed65b0fe223f6c0821d98e7a6bd4fa2cc419d1485d69bab4c49b090348e84b76",
+  "predictions_sha256": "01a52821c990007070f31b7a862e07cae12150ce76095fbd1a5777f341bc33a0",
+  "excluded_rows": {
+    "reconstructed_initial_position_rows": 38019
+  },
+  "metrics": {
+    "users": 1000,
+    "nonempty_truth_users": 149,
+    "empty_truth_users": 851,
+    "ndcg_at_10": 0.03207602198859759,
+    "ndcg_at_10_nonempty": 0.21527531535971536
+  }
+}
