@@ -1,0 +1,15 @@
+{
+  "method": "llmrank",
+  "protocol_sha256": "ed65b0fe223f6c0821d98e7a6bd4fa2cc419d1485d69bab4c49b090348e84b76",
+  "predictions_sha256": "f4140580e0904d60d27ffdf50283b5dbb7f5007955070eef0e1845ea54bf2de6",
+  "excluded_rows": {
+    "reconstructed_initial_position_rows": 38019
+  },
+  "metrics": {
+    "users": 1000,
+    "nonempty_truth_users": 149,
+    "empty_truth_users": 851,
+    "ndcg_at_10": 0.034644058199752525,
+    "ndcg_at_10_nonempty": 0.23251045771645992
+  }
+}

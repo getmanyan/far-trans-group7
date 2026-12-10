@@ -12,8 +12,8 @@
 | **Latest buy + item-kNN (ours)** | **0.06925810783509224** | 0.46481951567176005 |
 | Supplied LLM Encoder | 0.06525523165570854 | 0.43795457487052714 |
 | Encoder control (no-LLM original-text fill) | 0.06569308303093623 | 0.44089317470427 |
-| Supplied LLM Ranker (`llmrank`) | RANKER_ALL | RANKER_NE |
-| Ranker control (original candidate order) | RANKERC_ALL | RANKERC_NE |
+| Supplied LLM Ranker (`llmrank`) | 0.034644058199752525 ¹ | 0.23251045771645992 |
+| Ranker control (original candidate order) | 0.03207602198859759 (= CBF) | 0.21527531535971536 |
 | Latest Buy | 0.06558024052531937 | 0.44013584245180787 |
 | Latest Buy or Sell | 0.06426977017007388 | 0.43134073939646894 |
 | CBF | 0.03207602198859759 | 0.21527531535971536 |
@@ -49,7 +49,11 @@ python3 avito_final_evaluate.py --data-dir FAR-Trans --predictions out/avito_off
 
 - Encoder: `hybrid.py --encoder-only` with the bundled rewrites; all six scores equal `reference_metrics/encoder.json`
   to 1e-12 (`maria_final/out/avito_official/supplied_encoder_replay/`).
-- Ranker: RANKER_NOTE
+- Ranker: ¹ predictions published by Team 5 (`alinadmitrakova10/far-trans-llm4rec`, commit `99d1f84`), produced with
+  the unchanged package command and the pinned torch 2.11.0 / transformers 4.57.6 (292 fallbacks); re-scored by us
+  with the package evaluator and checked against each user's 50 CBF candidates. Our own Colab T4 run of the same
+  command stopped at 695/1,000 users when the free GPU quota ran out. Details, paired tests and a resumable notebook:
+  `maria_final/out/avito_official/supplied_ranker/`. Ours vs Ranker: +0.0346 [+0.0259, +0.0433].
 
 ## Development evidence and ablation
 
