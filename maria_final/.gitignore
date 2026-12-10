@@ -1,3 +1,4 @@
 out/*/predictions.csv
 out/*/per_user.json
 __pycache__/
+out/*/control_predictions.csv
