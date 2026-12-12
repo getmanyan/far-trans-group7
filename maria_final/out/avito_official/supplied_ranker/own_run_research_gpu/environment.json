@@ -1,0 +1,8 @@
+{
+ "gpu": "NVIDIA GeForce RTX 3080 Ti",
+ "torch": "2.8.0+cu128",
+ "transformers": "4.57.6",
+ "model_dir": "/home/avito/qwen3-1.7b/model",
+ "model_revision_file": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+ "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]"
+}

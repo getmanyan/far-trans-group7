@@ -1,0 +1,1 @@
+/home/avito/qwen3-1.7b/.venv/bin/python far_trans_llm_baselines/ranker.py --data-dir /home/avito/avito_ranker/FAR-Trans --output-dir /home/avito/avito_ranker/out/ranker --users-file users.txt --cutoff 2021-09-01 --horizon-days 60 --candidate-count 50 --model /home/avito/qwen3-1.7b/model --revision 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e --device auto --on-invalid fallback

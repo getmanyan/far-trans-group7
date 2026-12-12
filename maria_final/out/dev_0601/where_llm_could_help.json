@@ -1,0 +1,23 @@
+{
+ "catalogue_by_prebuyers": {
+  "warm_5plus": 196,
+  "cold_0": 516,
+  "rare_1_4": 55
+ },
+ "new_purchase_pairs_by_asset_bucket": {
+  "warm_5plus": 1001,
+  "rare_1_4": 4,
+  "cold_0": 3
+ },
+ "users_with_new_purchases": 597,
+ "buyers_by_history_len": {
+  "4+": 868,
+  "2-3": 187,
+  "1": 123
+ },
+ "buyers_with_new_by_history_len": {
+  "2-3": 85,
+  "4+": 447,
+  "1": 65
+ }
+}

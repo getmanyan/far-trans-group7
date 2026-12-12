@@ -1,0 +1,16 @@
+{
+ "mean_diff_vs_latest_buy": 0.003677867309772882,
+ "ci95": [
+  0.0019406844993324062,
+  0.00575000932385012
+ ],
+ "users_up": 18,
+ "users_down": 0,
+ "new_purchase_hits_team_vs_control": [
+  22,
+  5
+ ],
+ "diff_vs_supplied_encoder_reference": 0.004002876179383705,
+ "note": "Encoder reference (latest_llm_encoder_fill) as published in the AVITO reference scores; confirm against the official package. Bootstrap: 2000 resamples over the 1000 users, seed 42.",
+ "supplied_encoder_reference_full_precision": 0.06525523165570854
+}

@@ -1,0 +1,122 @@
+{
+ "buyers": 149,
+ "users_with_repeat": 105,
+ "users_with_new": 79,
+ "repeat_items": 205,
+ "new_items": 117,
+ "new_items_by_prior_buyers": {
+  "5+": 116,
+  "0": 1
+ },
+ "new_hits_team": 22,
+ "new_hits_ctrl": 5,
+ "repeat_hits_team": 175,
+ "repeat_hits_ctrl": 175,
+ "new_only_users": 44,
+ "new_only_users_hit_team": 13,
+ "new_only_users_hit_ctrl": 5,
+ "prefix_len_hist": {
+  "1": 435,
+  "2": 193,
+  "3": 95,
+  "10": 92,
+  "5": 43,
+  "6": 31,
+  "7": 22,
+  "4": 59,
+  "8": 15,
+  "9": 15
+ },
+ "new_only_missed_examples": [
+  {
+   "user": "17364EA91D0774FBF361",
+   "history_assets": 5,
+   "prefix_len": 5,
+   "new_bought": [
+    "GRS359353000"
+   ],
+   "new_bought_prior_buyers": [
+    335
+   ],
+   "new_bought_category": [
+    "Stock/Large Cap"
+   ],
+   "held_categories": [
+    "Stock/",
+    "Stock/Large Cap"
+   ]
+  },
+  {
+   "user": "59E01F7EAAF2E94AC85D",
+   "history_assets": 2,
+   "prefix_len": 2,
+   "new_bought": [
+    "CY0109232112"
+   ],
+   "new_bought_prior_buyers": [
+    300
+   ],
+   "new_bought_category": [
+    "Stock/"
+   ],
+   "held_categories": [
+    "Stock/Large Cap"
+   ]
+  },
+  {
+   "user": "0A708198475BE50B079E",
+   "history_assets": 2,
+   "prefix_len": 2,
+   "new_bought": [
+    "GRS346003007"
+   ],
+   "new_bought_prior_buyers": [
+    255
+   ],
+   "new_bought_category": [
+    "Stock/"
+   ],
+   "held_categories": [
+    "Stock/Large Cap"
+   ]
+  },
+  {
+   "user": "A3077B51C773B121FF97",
+   "history_assets": 12,
+   "prefix_len": 10,
+   "new_bought": [
+    "GRS087003000"
+   ],
+   "new_bought_prior_buyers": [
+    413
+   ],
+   "new_bought_category": [
+    "Stock/"
+   ],
+   "held_categories": [
+    "Bond/Corporate",
+    "Stock/",
+    "Stock/Large Cap"
+   ]
+  },
+  {
+   "user": "E0E01117B712C1B7C474",
+   "history_assets": 18,
+   "prefix_len": 10,
+   "new_bought": [
+    "GRS402003008"
+   ],
+   "new_bought_prior_buyers": [
+    90
+   ],
+   "new_bought_category": [
+    "Stock/"
+   ],
+   "held_categories": [
+    "Stock/",
+    "Stock/Large Cap"
+   ]
+  }
+ ],
+ "new_only_missed_count": 31
+}
