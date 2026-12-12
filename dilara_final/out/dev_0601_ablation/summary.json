@@ -1,0 +1,167 @@
+{
+ "summary": {
+  "lb+item_knn": {
+   "ndcg_all": 0.05364624563484838,
+   "ndcg_all_exact": 0.053646245634848336,
+   "ndcg_nonempty": 0.473799269596742,
+   "nonempty_users": 1178,
+   "ndcg_new_only_users_with_new": 0.06682649442740338,
+   "users_with_new": 597,
+   "ndcg_repeat_users_with_repeat": 0.68768170459406,
+   "users_with_repeat": 834,
+   "new_hits_total": 123,
+   "repeat_hits_total": 1298,
+   "new_hits_by_bucket": {
+    "cold_0": 0,
+    "rare_1_4": 0,
+    "warm_5plus": 123
+   },
+   "scoring_seconds": 4.578011670000741
+  },
+  "lb+knn+orig": {
+   "ndcg_all": 0.053527613864933064,
+   "ndcg_all_exact": 0.05352761386493303,
+   "ndcg_nonempty": 0.4727515234726343,
+   "nonempty_users": 1178,
+   "ndcg_new_only_users_with_new": 0.06451615176660407,
+   "users_with_new": 597,
+   "ndcg_repeat_users_with_repeat": 0.68768170459406,
+   "users_with_repeat": 834,
+   "new_hits_total": 120,
+   "repeat_hits_total": 1298,
+   "new_hits_by_bucket": {
+    "cold_0": 0,
+    "rare_1_4": 0,
+    "warm_5plus": 120
+   },
+   "scoring_seconds": 33.02233842299985
+  },
+  "lb+knn+orig+llm": {
+   "ndcg_all": 0.053641962135559995,
+   "ndcg_all_exact": 0.053641962135559954,
+   "ndcg_nonempty": 0.47376143808010673,
+   "nonempty_users": 1178,
+   "ndcg_new_only_users_with_new": 0.06674750498733382,
+   "users_with_new": 597,
+   "ndcg_repeat_users_with_repeat": 0.68768170459406,
+   "users_with_repeat": 834,
+   "new_hits_total": 127,
+   "repeat_hits_total": 1298,
+   "new_hits_by_bucket": {
+    "cold_0": 0,
+    "rare_1_4": 0,
+    "warm_5plus": 127
+   },
+   "scoring_seconds": 33.02471104800017
+  }
+ },
+ "comparisons": {
+  "C_vs_B_primary": {
+   "mean_diff": 0.00011434827062692653,
+   "mean_diff_naive": 0.00011434827062692653,
+   "up_down": [
+    21,
+    4
+   ],
+   "ci95": [
+    -4.017567887018601e-05,
+    0.0002750033809358497
+   ],
+   "from": "lb+knn+orig",
+   "to": "lb+knn+orig+llm"
+  },
+  "C_vs_A_secondary": {
+   "mean_diff": -4.283499288387527e-06,
+   "mean_diff_naive": -4.283499288387503e-06,
+   "up_down": [
+    37,
+    48
+   ],
+   "ci95": [
+    -0.00035660168339214784,
+    0.0003448808090112588
+   ],
+   "from": "lb+item_knn",
+   "to": "lb+knn+orig+llm"
+  },
+  "B_vs_A_context": {
+   "mean_diff": -0.00011863176991531406,
+   "mean_diff_naive": -0.00011863176991531403,
+   "up_down": [
+    37,
+    51
+   ],
+   "ci95": [
+    -0.0004876781843527753,
+    0.00023932257173064084
+   ],
+   "from": "lb+item_knn",
+   "to": "lb+knn+orig"
+  }
+ },
+ "sensitivity": {
+  "0.5": {
+   "C_vs_B_mean_diff": 0.00013762921577354381,
+   "C_ndcg_all": 0.05388251969697466,
+   "B_ndcg_all": 0.05374489048120112
+  },
+  "1.0": {
+   "C_vs_B_mean_diff": 0.00011434827062692653,
+   "C_ndcg_all": 0.053641962135559954,
+   "B_ndcg_all": 0.05352761386493303
+  },
+  "2.0": {
+   "C_vs_B_mean_diff": 4.8952499495282045e-05,
+   "C_ndcg_all": 0.0530674194156668,
+   "B_ndcg_all": 0.05301846691617151
+  }
+ },
+ "mechanism": {
+  "users_with_different_C_B_top10": 6425,
+  "share_users_different_C_B_top10": 0.6175509419454056,
+  "mean_top10_overlap_C_B": 0.9643790849672721
+ },
+ "expected_lb_item_knn": 0.053646245634848336,
+ "baseline_matches_expected": true,
+ "manifest": {
+  "development_results_not_official_benchmark": true,
+  "cutoff": "2021-06-01",
+  "end_exclusive": "2021-07-01",
+  "horizon_days": 30,
+  "users": 10404,
+  "users_sha256": "d469fd3eca2fa37c2afbb01e3179fec01aaab5605815ea797aeaae55ef5038ab",
+  "eligible_assets": 767,
+  "training_customers": 10457,
+  "training_pairs": 38041,
+  "arms": [
+   "lb+item_knn",
+   "lb+knn+orig",
+   "lb+knn+orig+llm"
+  ],
+  "fusion": {
+   "scheme": "per-query z-score, zero-variance component contributes 0",
+   "primary_weight": 1.0,
+   "sensitivity_grid": [
+    0.5,
+    1.0,
+    2.0
+   ]
+  },
+  "primary_contrast": "C_vs_B_primary",
+  "generations_sha256": "4ba16c9688c2e7687494bf90d38332035c647403c0903b052d412c202a53a043",
+  "llm_invalid_outputs": 0,
+  "replayed_prompts": 767,
+  "incl_explanations": "C adds the LLM paraphrase view to the same original metadata",
+  "timing_seconds": {
+   "preparation": 22.704466709000002,
+   "training": 0.21557400000000015,
+   "content_features": 0.058968042000000054
+  },
+  "script_sha256": "7f4674677efa638c58ab01e0fe57d56c5b53cd423ee98909dbd2d7070fb45f4f",
+  "hardware": {
+   "platform": "macOS-14.4-arm64-arm-64bit",
+   "python": "3.9.6",
+   "numpy": "2.0.2"
+  }
+ }
+}
